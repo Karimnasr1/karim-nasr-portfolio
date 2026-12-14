@@ -1,0 +1,1 @@
+Open index.html locally. To publish: create a GitHub repository, upload the CONTENTS of this folder, then Settings > Pages > Deploy from a branch > main > / (root). Review permission to share company/project material and contact details before publishing. The standalone HTML preview is separate.
